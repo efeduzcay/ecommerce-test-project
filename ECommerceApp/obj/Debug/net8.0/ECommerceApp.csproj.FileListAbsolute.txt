@@ -1,0 +1,14 @@
+/Users/efeduzcay/Desktop/eproje/ECommerceApp/bin/Debug/net8.0/ECommerceApp
+/Users/efeduzcay/Desktop/eproje/ECommerceApp/bin/Debug/net8.0/ECommerceApp.deps.json
+/Users/efeduzcay/Desktop/eproje/ECommerceApp/bin/Debug/net8.0/ECommerceApp.runtimeconfig.json
+/Users/efeduzcay/Desktop/eproje/ECommerceApp/bin/Debug/net8.0/ECommerceApp.dll
+/Users/efeduzcay/Desktop/eproje/ECommerceApp/bin/Debug/net8.0/ECommerceApp.pdb
+/Users/efeduzcay/Desktop/eproje/ECommerceApp/obj/Debug/net8.0/ECommerceApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/efeduzcay/Desktop/eproje/ECommerceApp/obj/Debug/net8.0/ECommerceApp.AssemblyInfoInputs.cache
+/Users/efeduzcay/Desktop/eproje/ECommerceApp/obj/Debug/net8.0/ECommerceApp.AssemblyInfo.cs
+/Users/efeduzcay/Desktop/eproje/ECommerceApp/obj/Debug/net8.0/ECommerceApp.csproj.CoreCompileInputs.cache
+/Users/efeduzcay/Desktop/eproje/ECommerceApp/obj/Debug/net8.0/ECommerceApp.dll
+/Users/efeduzcay/Desktop/eproje/ECommerceApp/obj/Debug/net8.0/refint/ECommerceApp.dll
+/Users/efeduzcay/Desktop/eproje/ECommerceApp/obj/Debug/net8.0/ECommerceApp.pdb
+/Users/efeduzcay/Desktop/eproje/ECommerceApp/obj/Debug/net8.0/ECommerceApp.genruntimeconfig.cache
+/Users/efeduzcay/Desktop/eproje/ECommerceApp/obj/Debug/net8.0/ref/ECommerceApp.dll
